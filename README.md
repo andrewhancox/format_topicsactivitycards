@@ -1,45 +1,13 @@
-# Topics activity cards format #
+# This repository has moved
 
-A simple format to allow topics and activities to be displayed as cards.
+The activity cards course format (`format_topicsactivitycards`) is now maintained at
+**[Open-Source-Learning/moodle-format_topicsactivitycards](https://github.com/Open-Source-Learning/moodle-format_topicsactivitycards)**.
 
-## Installing via uploaded ZIP file ##
+All of this repository's branches, tags and history have been copied there. Please report issues, open pull
+requests and get new releases from the new repository.
 
-1. Log in to your Moodle site as an admin and go to _Site administration >
-   Plugins > Install plugins_.
-2. Upload the ZIP file with the plugin code. You should only be prompted to add
-   extra details if your plugin type is not automatically detected.
-3. Check the plugin validation report and finish the installation.
+To point an existing clone at the new repository:
 
-## Installing manually ##
-
-The plugin can be also installed by putting the contents of this directory to
-
-    {your/moodle/dirroot}/course/format/topicsactivitycards
-
-Afterwards, log in to your Moodle site as an admin and go to _Site administration >
-Notifications_ to complete the installation.
-
-Alternatively, you can run
-
-    $ php admin/cli/upgrade.php
-
-to complete the installation from the command line.
-
-## To recompile the CSS ##
-sass scss/styles.scss styles.css
-
-## License ##
-
-2023 Andrew Hancox <andrewdchancox@googlemail.com>
-
-This program is free software: you can redistribute it and/or modify it under
-the terms of the GNU General Public License as published by the Free Software
-Foundation, either version 3 of the License, or (at your option) any later
-version.
-
-This program is distributed in the hope that it will be useful, but WITHOUT ANY
-WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
-PARTICULAR PURPOSE.  See the GNU General Public License for more details.
-
-You should have received a copy of the GNU General Public License along with
-this program.  If not, see <https://www.gnu.org/licenses/>.
+```bash
+git remote set-url origin https://github.com/Open-Source-Learning/moodle-format_topicsactivitycards.git
+```
